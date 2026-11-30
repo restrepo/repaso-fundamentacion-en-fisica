@@ -1,0 +1,230 @@
+{
+  "titulo": "Programa de revisión e investigación educativa (PER)",
+  "introduccion": "<p>Fundamentación en Física · Universidad de Antioquia · Physics Education Research (PER).</p><p>Objetivo: mejorar la resolución cuantitativa de problemas mediante investigación en educación en física.</p><p><strong>8 semanas · 3 h/semana · 0/8 completadas.</strong> Inicio: por definir.</p><p><a href=\"https://restrepo.github.io/repaso-fundamentacion-en-fisica/programa/per.html\">Versión en diapositivas</a> · <a href=\"https://github.com/restrepo/repaso-fundamentacion-en-fisica/blob/main/fuentes/per/cronograma.json\">Registro maestro editable</a></p>",
+  "credito": "Seguimiento PER · Fundamentación en Física",
+  "referencia": "Registro maestro fuentes/per/cronograma.json · plan recuperado el 2026-11-29",
+  "temas": [
+    {
+      "id": "metodo",
+      "titulo": "Metodología semanal",
+      "principal": "<ul><li>Leer 2–3 artículos</li><li>Discusión crítica guiada</li><li>Aplicar hallazgos a los apuntes</li><li>Diseñar un pequeño experimento o diagnóstico</li><li>Registrar hallazgos y decisiones</li></ul><p>Dedicar aproximadamente 24 horas en total. Registrar evidencia antes de cambiar el estado de una semana.</p>",
+      "fuentes": [
+        "metodo"
+      ],
+      "detalles": []
+    },
+    {
+      "id": "cronograma",
+      "titulo": "Cronograma completo",
+      "principal": "<table><thead><tr><th>Semana</th><th>Tema</th><th>Estado</th></tr></thead><tbody><tr><td>1</td><td><a href=\"#semana-1\">Magnitudes físicas, unidades y análisis dimensional</a></td><td>Pendiente</td></tr><tr><td>2</td><td><a href=\"#semana-2\">Álgebra simbólica</a></td><td>Pendiente</td></tr><tr><td>3</td><td><a href=\"#semana-3\">Construcción de sentido matemático</a></td><td>Pendiente</td></tr><tr><td>4</td><td><a href=\"#semana-4\">Representaciones físicas y matemáticas</a></td><td>Pendiente</td></tr><tr><td>5</td><td><a href=\"#semana-5\">Aprendizaje activo</a></td><td>Pendiente</td></tr><tr><td>6</td><td><a href=\"#semana-6\">Transferencia y retención</a></td><td>Pendiente</td></tr><tr><td>7</td><td><a href=\"#semana-7\">Instrumentos de evaluación</a></td><td>Pendiente</td></tr><tr><td>8</td><td><a href=\"#semana-8\">Diseño de investigación educativa</a></td><td>Pendiente</td></tr></tbody></table>",
+      "fuentes": [
+        "cronograma"
+      ],
+      "detalles": []
+    },
+    {
+      "id": "semana-1",
+      "titulo": "Semana 1 · Magnitudes físicas, unidades y análisis dimensional",
+      "principal": "<p><strong>Aplicación al curso:</strong> Fluidez de unidades, consistencia dimensional y conversiones solo cuando sean necesarias.</p><p><strong>Estado:</strong> Pendiente</p>",
+      "fuentes": [
+        "semana-1"
+      ],
+      "detalles": [
+        {
+          "tipo": "Producto",
+          "titulo": "Entregable propuesto",
+          "contenido": "<p>Diagnóstico de unidades y análisis de errores</p>",
+          "fuentes": []
+        },
+        {
+          "tipo": "Seguimiento",
+          "titulo": "Evidencias registradas",
+          "contenido": "<p>Sin registrar.</p>",
+          "fuentes": []
+        }
+      ]
+    },
+    {
+      "id": "semana-2",
+      "titulo": "Semana 2 · Álgebra simbólica",
+      "principal": "<p><strong>Aplicación al curso:</strong> Manipular ecuaciones físicas antes de sustituir números.</p><p><strong>Estado:</strong> Pendiente</p>",
+      "fuentes": [
+        "semana-2"
+      ],
+      "detalles": [
+        {
+          "tipo": "Producto",
+          "titulo": "Entregable propuesto",
+          "contenido": "<p>Secuencia de ejercicios de manipulación simbólica</p>",
+          "fuentes": []
+        },
+        {
+          "tipo": "Seguimiento",
+          "titulo": "Evidencias registradas",
+          "contenido": "<p>Sin registrar.</p>",
+          "fuentes": []
+        }
+      ]
+    },
+    {
+      "id": "semana-3",
+      "titulo": "Semana 3 · Construcción de sentido matemático",
+      "principal": "<p><strong>Aplicación al curso:</strong> Interpretación física de ecuaciones, proporcionalidad y casos límite.</p><p><strong>Estado:</strong> Pendiente</p>",
+      "fuentes": [
+        "semana-3"
+      ],
+      "detalles": [
+        {
+          "tipo": "Producto",
+          "titulo": "Entregable propuesto",
+          "contenido": "<p>Preguntas de interpretación y rúbrica preliminar</p>",
+          "fuentes": []
+        },
+        {
+          "tipo": "Seguimiento",
+          "titulo": "Evidencias registradas",
+          "contenido": "<p>Sin registrar.</p>",
+          "fuentes": []
+        }
+      ]
+    },
+    {
+      "id": "semana-4",
+      "titulo": "Semana 4 · Representaciones físicas y matemáticas",
+      "principal": "<p><strong>Aplicación al curso:</strong> Traducir situaciones físicas a diagramas, vectores, gráficos y ecuaciones.</p><p><strong>Estado:</strong> Pendiente</p>",
+      "fuentes": [
+        "semana-4"
+      ],
+      "detalles": [
+        {
+          "tipo": "Producto",
+          "titulo": "Entregable propuesto",
+          "contenido": "<p>Actividad de traducción entre representaciones</p>",
+          "fuentes": []
+        },
+        {
+          "tipo": "Seguimiento",
+          "titulo": "Evidencias registradas",
+          "contenido": "<p>Sin registrar.</p>",
+          "fuentes": []
+        }
+      ]
+    },
+    {
+      "id": "semana-5",
+      "titulo": "Semana 5 · Aprendizaje activo",
+      "principal": "<p><strong>Aplicación al curso:</strong> Resolución cuantitativa de problemas, ejemplos resueltos y andamiaje.</p><p><strong>Estado:</strong> Pendiente</p>",
+      "fuentes": [
+        "semana-5"
+      ],
+      "detalles": [
+        {
+          "tipo": "Producto",
+          "titulo": "Entregable propuesto",
+          "contenido": "<p>Actividad de aprendizaje activo con evaluación</p>",
+          "fuentes": []
+        },
+        {
+          "tipo": "Seguimiento",
+          "titulo": "Evidencias registradas",
+          "contenido": "<p>Sin registrar.</p>",
+          "fuentes": []
+        }
+      ]
+    },
+    {
+      "id": "semana-6",
+      "titulo": "Semana 6 · Transferencia y retención",
+      "principal": "<p><strong>Aplicación al curso:</strong> Aplicar competencias previas a situaciones físicas nuevas.</p><p><strong>Estado:</strong> Pendiente</p>",
+      "fuentes": [
+        "semana-6"
+      ],
+      "detalles": [
+        {
+          "tipo": "Producto",
+          "titulo": "Entregable propuesto",
+          "contenido": "<p>Tareas de transferencia y retención</p>",
+          "fuentes": []
+        },
+        {
+          "tipo": "Seguimiento",
+          "titulo": "Evidencias registradas",
+          "contenido": "<p>Sin registrar.</p>",
+          "fuentes": []
+        }
+      ]
+    },
+    {
+      "id": "semana-7",
+      "titulo": "Semana 7 · Instrumentos de evaluación",
+      "principal": "<p><strong>Aplicación al curso:</strong> Instrumentos validados, preguntas diagnósticas y rúbricas de resolución de problemas.</p><p><strong>Estado:</strong> Pendiente</p>",
+      "fuentes": [
+        "semana-7"
+      ],
+      "detalles": [
+        {
+          "tipo": "Producto",
+          "titulo": "Entregable propuesto",
+          "contenido": "<p>Inventario de instrumentos y criterios de selección</p>",
+          "fuentes": []
+        },
+        {
+          "tipo": "Seguimiento",
+          "titulo": "Evidencias registradas",
+          "contenido": "<p>Sin registrar.</p>",
+          "fuentes": []
+        }
+      ]
+    },
+    {
+      "id": "semana-8",
+      "titulo": "Semana 8 · Diseño de investigación educativa",
+      "principal": "<p><strong>Aplicación al curso:</strong> Diseñar una evaluación experimental de las intervenciones del curso.</p><p><strong>Estado:</strong> Pendiente</p>",
+      "fuentes": [
+        "semana-8"
+      ],
+      "detalles": [
+        {
+          "tipo": "Producto",
+          "titulo": "Entregable propuesto",
+          "contenido": "<p>Protocolo de evaluación del curso</p>",
+          "fuentes": []
+        },
+        {
+          "tipo": "Seguimiento",
+          "titulo": "Evidencias registradas",
+          "contenido": "<p>Sin registrar.</p>",
+          "fuentes": []
+        }
+      ]
+    },
+    {
+      "id": "casos",
+      "titulo": "Dos casos transversales",
+      "principal": "<ul><li>Equilibrio de tres cargas eléctricas mediante la ley de Coulomb</li><li>Cálculo de longitudes de onda de la serie de Balmer</li></ul><p>Elegir unidades coherentes, simplificar simbólicamente, anticipar las unidades del resultado, convertir solo si hace falta y comprobar plausibilidad.</p>",
+      "fuentes": [
+        "casos"
+      ],
+      "detalles": []
+    },
+    {
+      "id": "lecturas",
+      "titulo": "Bibliografía inicial recuperada",
+      "principal": "<ul><li>Docktor y Mestre — Synthesis of discipline-based education research in physics</li><li>Freeman et al. — Active learning increases student performance</li><li>Deslauriers et al. — Measuring actual learning versus feeling of learning</li><li>Docktor et al. — Assessing student written problem solutions</li><li>Kuo et al. — Assessing mathematical sensemaking in physics</li><li>Musengimana et al. — Instructional strategies for enhancing students’ problem-solving skills in physics</li><li>Hofmann et al. — Supporting sensemaking of physics equations</li></ul><p>Asignación semanal de lecturas y referencias completas: pendientes de verificación.</p>",
+      "fuentes": [
+        "lecturas"
+      ],
+      "detalles": []
+    },
+    {
+      "id": "seguimiento",
+      "titulo": "Estado y próximo paso",
+      "principal": "<p>Plan recuperado; ejecución no documentada</p><p>Material de apoyo existente: apuntes interactivos del capítulo 4; validación parcial. No constituye evidencia de una intervención PER.</p><p>Próximo paso: iniciar la semana 1 y documentar lecturas, diagnóstico y decisiones.</p><p>Se recuperaron las prioridades semanales y la bibliografía inicial, no una asignación exacta de artículos por semana ni fechas calendario. Los productos son una propuesta operativa; ninguna intervención se declara ejecutada.</p>",
+      "fuentes": [
+        "seguimiento"
+      ],
+      "detalles": []
+    }
+  ],
+  "omisiones": []
+}

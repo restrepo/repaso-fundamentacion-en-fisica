@@ -1,0 +1,35 @@
+"""Regenera el documento de lectura vertical PER desde el mismo registro del deck."""
+import argparse,json,subprocess,sys
+from pathlib import Path
+from html import escape as e
+p=argparse.ArgumentParser()
+p.add_argument('--skill',required=True,type=Path,help='Carpeta de leccion-to-doc')
+a=p.parse_args()
+root=Path(__file__).resolve().parents[1]
+d=root/'fuentes/per'
+data=json.loads((d/'cronograma.json').read_text())
+weeks=data['semanas']
+done=sum(w['estado']=='Completada' for w in weeks)
+topics=[]; inventory=[]
+def topic(id,title,main,details=()):
+    inventory.append({'id':id,'origen':'fuentes/per/cronograma.json'})
+    topics.append({'id':id,'titulo':title,'principal':main,'fuentes':[id],'detalles':list(details)})
+def detail(kind,title,body):
+    return {'tipo':kind,'titulo':title,'contenido':body,'fuentes':[]}
+def lst(xs):return '<ul>'+''.join('<li>'+e(x)+'</li>' for x in xs)+'</ul>'
+def para(s):return '<p>'+e(s)+'</p>'
+topic('metodo','Metodología semanal',lst(data['metodologia'])+para('Dedicar aproximadamente 24 horas en total. Registrar evidencia antes de cambiar el estado de una semana.'))
+rows=''.join(f'<tr><td>{w["id"]}</td><td><a href="#semana-{w["id"]}">{e(w["tema"])}</a></td><td>{e(w["estado"])}</td></tr>' for w in weeks)
+topic('cronograma','Cronograma completo',f'<table><thead><tr><th>Semana</th><th>Tema</th><th>Estado</th></tr></thead><tbody>{rows}</tbody></table>')
+for w in weeks:
+    topic(f'semana-{w["id"]}',f'Semana {w["id"]} · {w["tema"]}',
+          '<p><strong>Aplicación al curso:</strong> '+e(w['aplicacion'])+'</p><p><strong>Estado:</strong> '+e(w['estado'])+'</p>',
+          [detail('Producto','Entregable propuesto',para(w['producto'])),detail('Seguimiento','Evidencias registradas',lst(w['evidencias']) if w['evidencias'] else para('Sin registrar.'))])
+topic('casos','Dos casos transversales',lst(data['casos_transversales'])+para('Elegir unidades coherentes, simplificar simbólicamente, anticipar las unidades del resultado, convertir solo si hace falta y comprobar plausibilidad.'))
+topic('lecturas','Bibliografía inicial recuperada',lst(data['bibliografia_inicial'])+para('Asignación semanal de lecturas y referencias completas: pendientes de verificación.'))
+topic('seguimiento','Estado y próximo paso',para(data['estado'])+para('Material de apoyo existente: apuntes interactivos del capítulo 4; validación parcial. No constituye evidencia de una intervención PER.')+para('Próximo paso: iniciar la semana 1 y documentar lecturas, diagnóstico y decisiones.')+para(data['notas']))
+doc={'titulo':data['titulo'],'introduccion':f'<p>{e(data["curso"])} · Physics Education Research (PER).</p><p>Objetivo: mejorar la resolución cuantitativa de problemas mediante investigación en educación en física.</p><p><strong>{data["duracion_semanas"]} semanas · {data["horas_por_semana"]} h/semana · {done}/{len(weeks)} completadas.</strong> Inicio: {e(data["fecha_inicio"] or "por definir")}.</p><p><a href="https://restrepo.github.io/repaso-fundamentacion-en-fisica/programa/per.html">Versión en diapositivas</a> · <a href="https://github.com/restrepo/repaso-fundamentacion-en-fisica/blob/main/fuentes/per/cronograma.json">Registro maestro editable</a></p>',
+     'credito':'Seguimiento PER · Fundamentación en Física','referencia':'Registro maestro fuentes/per/cronograma.json · plan recuperado el '+data['fecha_recuperacion'],'temas':topics,'omisiones':[]}
+for f,obj in [('contenido-doc.json',doc),('inventario-doc.json',inventory)]:
+    (d/f).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+subprocess.run([sys.executable,str(a.skill.resolve()/'scripts/build_doc.py'),str(d/'contenido-doc.json'),'--base',str(d),'--inventory',str(d/'inventario-doc.json'),'--out',str(root/'docs/programa/per-documento.html')],check=True)

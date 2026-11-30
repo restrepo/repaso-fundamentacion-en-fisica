@@ -1,0 +1,54 @@
+[
+  {
+    "id": "metodo",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "cronograma",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "semana-1",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "semana-2",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "semana-3",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "semana-4",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "semana-5",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "semana-6",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "semana-7",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "semana-8",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "casos",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "lecturas",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "seguimiento",
+    "origen": "fuentes/per/cronograma.json"
+  }
+]

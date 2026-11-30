@@ -20,3 +20,9 @@ assert [w["id"] for w in per["semanas"]]==list(range(1,9))
 assert (site/"programa/per.html").is_file()
 assert len(re.findall(r'class="diapositiva"', (site/"programa/per.html").read_text()))>=8
 print("PASS: PER schedule and generated deck")
+
+assert (site/"programa/per-documento.html").is_file()
+per_doc=(site/"programa/per-documento.html").read_text()
+assert all(f'id="semana-{i}"' in per_doc for i in range(1,9))
+assert "body{margin:0;width:100%;max-width:none" in per_doc
+print("PASS: PER vertical document and eight weekly sections")

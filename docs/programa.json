@@ -45,6 +45,7 @@
     "seguimiento": "programa/per.html",
     "semanas": 8,
     "horas_por_semana": 3,
-    "fecha_inicio": null
+    "fecha_inicio": null,
+    "documento": "programa/per-documento.html"
   }
 }

@@ -13,6 +13,7 @@ Repositorio independiente del curso original. Estado: experimental, v0.1.
 ## Programa PER (ocho semanas)
 
 - [Cronograma y seguimiento interactivo](https://restrepo.github.io/repaso-fundamentacion-en-fisica/programa/per.html): 8 semanas, aproximadamente 3 horas por semana.
+- [Documento de lectura vertical](https://restrepo.github.io/repaso-fundamentacion-en-fisica/programa/per-documento.html): generado desde el mismo registro con leccion-to-doc. Regenerar con `python scripts/build_per_doc.py --skill /ruta/leccion-to-doc`.
 - Fuente canónica: [fuentes/per/cronograma.json](fuentes/per/cronograma.json). Los estados y las evidencias se actualizan allí; no se confunden los materiales de apoyo con intervenciones realizadas.
 - Regenerar: `python scripts/build_per.py --skill /ruta/leccion-a-deck`, empleando la versión suministrada de la skill (HTML autónomo). El script sincroniza también `docs/programa/per-cronograma.json`.
 - Sin fecha de inicio acordada. Todas las semanas quedan pendientes de ejecución documentada.

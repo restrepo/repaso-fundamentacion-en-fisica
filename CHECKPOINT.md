@@ -35,3 +35,5 @@ No declarar el capítulo 4 ni el programa como estables todavía. Mantener las c
 - Fuente: `fuentes/per/cronograma.json`; seguimiento: `docs/programa/per.html`, generado con leccion-a-deck.
 - Próximo paso: semana 1. No hay avances PER semanales confirmados ni fecha de inicio acordada.
 - Verificación: estructura del sitio y presencia de 16 diapositivas y cromo comprobadas. Validación visual pendiente (Chromium no disponible en el entorno de construcción).
+
+- Versión de lectura vertical PER: `docs/programa/per-documento.html`, generada con leccion-to-doc desde el registro maestro; índice, cronograma y 16 subsecciones colapsables.
