@@ -6,26 +6,149 @@
   "fecha_inicio": null,
   "fecha_recuperacion": "2026-11-29",
   "estado": "Plan recuperado; ejecución no documentada",
-  "metodologia": ["Leer 2–3 artículos", "Discusión crítica guiada", "Aplicar hallazgos a los apuntes", "Diseñar un pequeño experimento o diagnóstico", "Registrar hallazgos y decisiones"],
+  "metodologia": [
+    "Leer 2–3 artículos",
+    "Discusión crítica guiada",
+    "Aplicar hallazgos a los apuntes",
+    "Diseñar un pequeño experimento o diagnóstico",
+    "Registrar hallazgos y decisiones"
+  ],
   "semanas": [
-    {"id":1,"tema":"Magnitudes físicas, unidades y análisis dimensional","aplicacion":"Fluidez de unidades, consistencia dimensional y conversiones solo cuando sean necesarias.","producto":"Diagnóstico de unidades y análisis de errores","estado":"Pendiente","evidencias":[]},
-    {"id":2,"tema":"Álgebra simbólica","aplicacion":"Manipular ecuaciones físicas antes de sustituir números.","producto":"Secuencia de ejercicios de manipulación simbólica","estado":"Pendiente","evidencias":[]},
-    {"id":3,"tema":"Construcción de sentido matemático","aplicacion":"Interpretación física de ecuaciones, proporcionalidad y casos límite.","producto":"Preguntas de interpretación y rúbrica preliminar","estado":"Pendiente","evidencias":[]},
-    {"id":4,"tema":"Representaciones físicas y matemáticas","aplicacion":"Traducir situaciones físicas a diagramas, vectores, gráficos y ecuaciones.","producto":"Actividad de traducción entre representaciones","estado":"Pendiente","evidencias":[]},
-    {"id":5,"tema":"Aprendizaje activo","aplicacion":"Resolución cuantitativa de problemas, ejemplos resueltos y andamiaje.","producto":"Actividad de aprendizaje activo con evaluación","estado":"Pendiente","evidencias":[]},
-    {"id":6,"tema":"Transferencia y retención","aplicacion":"Aplicar competencias previas a situaciones físicas nuevas.","producto":"Tareas de transferencia y retención","estado":"Pendiente","evidencias":[]},
-    {"id":7,"tema":"Instrumentos de evaluación","aplicacion":"Instrumentos validados, preguntas diagnósticas y rúbricas de resolución de problemas.","producto":"Inventario de instrumentos y criterios de selección","estado":"Pendiente","evidencias":[]},
-    {"id":8,"tema":"Diseño de investigación educativa","aplicacion":"Diseñar una evaluación experimental de las intervenciones del curso.","producto":"Protocolo de evaluación del curso","estado":"Pendiente","evidencias":[]}
+    {
+      "id": 1,
+      "tema": "Magnitudes físicas, unidades y análisis dimensional",
+      "aplicacion": "Fluidez de unidades, consistencia dimensional y conversiones solo cuando sean necesarias.",
+      "producto": "Diagnóstico de unidades y análisis de errores",
+      "estado": "Pendiente",
+      "evidencias": [],
+      "lecturas": [
+        {
+          "id": "amos-2020",
+          "prioridad": "Principal",
+          "enfoque": "Diagnosticar dificultades con sistemas de unidades, ecuaciones simbólicas y argumentos de funciones."
+        },
+        {
+          "id": "hofmann-2026",
+          "prioridad": "Principal",
+          "enfoque": "Analizar la intervención que enseña explícitamente análisis dimensional y otras estrategias de evaluación de ecuaciones."
+        },
+        {
+          "id": "akinyemi-2025",
+          "prioridad": "Complementaria",
+          "enfoque": "Examinar estrategias de evaluación de expresiones en física introductoria, incluido el análisis de unidades."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tema": "Álgebra simbólica",
+      "aplicacion": "Manipular ecuaciones físicas antes de sustituir números.",
+      "producto": "Secuencia de ejercicios de manipulación simbólica",
+      "estado": "Pendiente",
+      "evidencias": []
+    },
+    {
+      "id": 3,
+      "tema": "Construcción de sentido matemático",
+      "aplicacion": "Interpretación física de ecuaciones, proporcionalidad y casos límite.",
+      "producto": "Preguntas de interpretación y rúbrica preliminar",
+      "estado": "Pendiente",
+      "evidencias": []
+    },
+    {
+      "id": 4,
+      "tema": "Representaciones físicas y matemáticas",
+      "aplicacion": "Traducir situaciones físicas a diagramas, vectores, gráficos y ecuaciones.",
+      "producto": "Actividad de traducción entre representaciones",
+      "estado": "Pendiente",
+      "evidencias": []
+    },
+    {
+      "id": 5,
+      "tema": "Aprendizaje activo",
+      "aplicacion": "Resolución cuantitativa de problemas, ejemplos resueltos y andamiaje.",
+      "producto": "Actividad de aprendizaje activo con evaluación",
+      "estado": "Pendiente",
+      "evidencias": []
+    },
+    {
+      "id": 6,
+      "tema": "Transferencia y retención",
+      "aplicacion": "Aplicar competencias previas a situaciones físicas nuevas.",
+      "producto": "Tareas de transferencia y retención",
+      "estado": "Pendiente",
+      "evidencias": []
+    },
+    {
+      "id": 7,
+      "tema": "Instrumentos de evaluación",
+      "aplicacion": "Instrumentos validados, preguntas diagnósticas y rúbricas de resolución de problemas.",
+      "producto": "Inventario de instrumentos y criterios de selección",
+      "estado": "Pendiente",
+      "evidencias": []
+    },
+    {
+      "id": 8,
+      "tema": "Diseño de investigación educativa",
+      "aplicacion": "Diseñar una evaluación experimental de las intervenciones del curso.",
+      "producto": "Protocolo de evaluación del curso",
+      "estado": "Pendiente",
+      "evidencias": []
+    }
   ],
   "bibliografia_inicial": [
-    "Docktor y Mestre — Synthesis of discipline-based education research in physics",
-    "Freeman et al. — Active learning increases student performance",
-    "Deslauriers et al. — Measuring actual learning versus feeling of learning",
-    "Docktor et al. — Assessing student written problem solutions",
-    "Kuo et al. — Assessing mathematical sensemaking in physics",
-    "Musengimana et al. — Instructional strategies for enhancing students’ problem-solving skills in physics",
-    "Hofmann et al. — Supporting sensemaking of physics equations"
+    {
+      "id": "docktor-mestre-2014",
+      "cita": "Docktor y Mestre (2014). Synthesis of discipline-based education research in physics.",
+      "url": "https://doi.org/10.1103/PhysRevSTPER.10.020119"
+    },
+    {
+      "id": "freeman-2014",
+      "cita": "Freeman et al. (2014). Active learning increases student performance in science, engineering, and mathematics.",
+      "url": "https://doi.org/10.1073/pnas.1319030111"
+    },
+    {
+      "id": "deslauriers-2019",
+      "cita": "Deslauriers et al. (2019). Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom.",
+      "url": "https://doi.org/10.1073/pnas.1821936116"
+    },
+    {
+      "id": "docktor-2016",
+      "cita": "Docktor et al. (2016). Assessing student written problem solutions: A problem-solving rubric with application to introductory physics.",
+      "url": "https://doi.org/10.1103/PhysRevPhysEducRes.12.010130"
+    },
+    {
+      "id": "kuo-2020",
+      "cita": "Kuo et al. (2020). Assessing mathematical sensemaking in physics through calculation-concept crossover.",
+      "url": "https://doi.org/10.1103/PhysRevPhysEducRes.16.020109"
+    },
+    {
+      "id": "musengimana-2025",
+      "cita": "Musengimana et al. (2025). Instructional strategies for enhancing students’ problem-solving skills in physics: a systematic review.",
+      "url": "https://doi.org/10.1007/s44217-025-00733-x"
+    },
+    {
+      "id": "hofmann-2026",
+      "cita": "Hofmann et al. (2026). Supporting sensemaking of physics equations: An intervention study in undergraduate courses.",
+      "url": "https://doi.org/10.1103/mb7q-kf2s"
+    }
   ],
-  "casos_transversales": ["Equilibrio de tres cargas eléctricas mediante la ley de Coulomb", "Cálculo de longitudes de onda de la serie de Balmer"],
-  "notas": "Se recuperaron las prioridades semanales y la bibliografía inicial, no una asignación exacta de artículos por semana ni fechas calendario. Los productos son una propuesta operativa; ninguna intervención se declara ejecutada."
+  "casos_transversales": [
+    "Equilibrio de tres cargas eléctricas mediante la ley de Coulomb",
+    "Cálculo de longitudes de onda de la serie de Balmer"
+  ],
+  "notas": "Se recuperaron las prioridades semanales y la bibliografía inicial; enlaces verificados. Lecturas de la semana 1: selección propuesta. Las lecturas de las semanas 2–8 y las fechas calendario están por definir. Ninguna intervención se declara ejecutada.",
+  "bibliografia_complementaria": [
+    {
+      "id": "amos-2020",
+      "cita": "Amos, Harris y Hutchinson (2020). Excerpts from an exploratory survey of units/dimensional analysis in introductory physics.",
+      "url": "https://doi.org/10.1119/perc.2020.pr.Amos",
+      "pdf": "https://www.per-central.org/items/perc/5301.pdf"
+    },
+    {
+      "id": "akinyemi-2025",
+      "cita": "Akinyemi, Loverude y Thompson (2025). Solution evaluation strategies used by first-year physics students.",
+      "url": "https://doi.org/10.1103/rsh8-1ftk"
+    }
+  ]
 }

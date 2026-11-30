@@ -44,7 +44,15 @@
     "origen": "fuentes/per/cronograma.json"
   },
   {
+    "id": "lecturas-semana-1",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
     "id": "lecturas",
+    "origen": "fuentes/per/cronograma.json"
+  },
+  {
+    "id": "lecturas-complementarias",
     "origen": "fuentes/per/cronograma.json"
   },
   {
