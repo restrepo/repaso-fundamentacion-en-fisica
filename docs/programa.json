@@ -1,9 +1,50 @@
 {
- "version":"0.1.0-draft","fecha":"2026-11-29","origen":"restrepo/fundamentacion_en_fisica","estado":"experimental",
- "capitulos":[
- {"id":"0","titulo":"Estructura de la materia","apuntes":null,"estado":"pendiente"},
- {"id":"1","titulo":"Preliminares","apuntes":null,"estado":"diapositivas regeneradas; apuntes pendientes"},
- {"id":"2","titulo":"Relatividad especial","apuntes":null,"estado":"pendiente"},
- {"id":"3","titulo":"Dinámica newtoniana","apuntes":null,"estado":"pendiente"},
- {"id":"4","titulo":"Electromagnetismo","apuntes":"apuntes/capitulo-4.html","estado":"experimental","temas":9,"subsecciones":99,"recursos":72,"imagenes":14,"validacion":"estructura y sintaxis comprobadas; navegador y aula pendientes"}]
+  "version": "0.1.0-draft",
+  "fecha": "2026-11-29",
+  "origen": "restrepo/fundamentacion_en_fisica",
+  "estado": "experimental",
+  "capitulos": [
+    {
+      "id": "0",
+      "titulo": "Estructura de la materia",
+      "apuntes": null,
+      "estado": "pendiente"
+    },
+    {
+      "id": "1",
+      "titulo": "Preliminares",
+      "apuntes": null,
+      "estado": "diapositivas regeneradas; apuntes pendientes"
+    },
+    {
+      "id": "2",
+      "titulo": "Relatividad especial",
+      "apuntes": null,
+      "estado": "pendiente"
+    },
+    {
+      "id": "3",
+      "titulo": "Dinámica newtoniana",
+      "apuntes": null,
+      "estado": "pendiente"
+    },
+    {
+      "id": "4",
+      "titulo": "Electromagnetismo",
+      "apuntes": "apuntes/capitulo-4.html",
+      "estado": "experimental",
+      "temas": 9,
+      "subsecciones": 99,
+      "recursos": 72,
+      "imagenes": 14,
+      "validacion": "estructura y sintaxis comprobadas; navegador y aula pendientes"
+    }
+  ],
+  "per": {
+    "cronograma": "programa/per-cronograma.json",
+    "seguimiento": "programa/per.html",
+    "semanas": 8,
+    "horas_por_semana": 3,
+    "fecha_inicio": null
+  }
 }

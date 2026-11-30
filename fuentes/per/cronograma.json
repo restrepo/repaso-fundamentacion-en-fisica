@@ -1,0 +1,31 @@
+{
+  "titulo": "Programa de revisión e investigación educativa (PER)",
+  "curso": "Fundamentación en Física · Universidad de Antioquia",
+  "duracion_semanas": 8,
+  "horas_por_semana": 3,
+  "fecha_inicio": null,
+  "fecha_recuperacion": "2026-11-29",
+  "estado": "Plan recuperado; ejecución no documentada",
+  "metodologia": ["Leer 2–3 artículos", "Discusión crítica guiada", "Aplicar hallazgos a los apuntes", "Diseñar un pequeño experimento o diagnóstico", "Registrar hallazgos y decisiones"],
+  "semanas": [
+    {"id":1,"tema":"Magnitudes físicas, unidades y análisis dimensional","aplicacion":"Fluidez de unidades, consistencia dimensional y conversiones solo cuando sean necesarias.","producto":"Diagnóstico de unidades y análisis de errores","estado":"Pendiente","evidencias":[]},
+    {"id":2,"tema":"Álgebra simbólica","aplicacion":"Manipular ecuaciones físicas antes de sustituir números.","producto":"Secuencia de ejercicios de manipulación simbólica","estado":"Pendiente","evidencias":[]},
+    {"id":3,"tema":"Construcción de sentido matemático","aplicacion":"Interpretación física de ecuaciones, proporcionalidad y casos límite.","producto":"Preguntas de interpretación y rúbrica preliminar","estado":"Pendiente","evidencias":[]},
+    {"id":4,"tema":"Representaciones físicas y matemáticas","aplicacion":"Traducir situaciones físicas a diagramas, vectores, gráficos y ecuaciones.","producto":"Actividad de traducción entre representaciones","estado":"Pendiente","evidencias":[]},
+    {"id":5,"tema":"Aprendizaje activo","aplicacion":"Resolución cuantitativa de problemas, ejemplos resueltos y andamiaje.","producto":"Actividad de aprendizaje activo con evaluación","estado":"Pendiente","evidencias":[]},
+    {"id":6,"tema":"Transferencia y retención","aplicacion":"Aplicar competencias previas a situaciones físicas nuevas.","producto":"Tareas de transferencia y retención","estado":"Pendiente","evidencias":[]},
+    {"id":7,"tema":"Instrumentos de evaluación","aplicacion":"Instrumentos validados, preguntas diagnósticas y rúbricas de resolución de problemas.","producto":"Inventario de instrumentos y criterios de selección","estado":"Pendiente","evidencias":[]},
+    {"id":8,"tema":"Diseño de investigación educativa","aplicacion":"Diseñar una evaluación experimental de las intervenciones del curso.","producto":"Protocolo de evaluación del curso","estado":"Pendiente","evidencias":[]}
+  ],
+  "bibliografia_inicial": [
+    "Docktor y Mestre — Synthesis of discipline-based education research in physics",
+    "Freeman et al. — Active learning increases student performance",
+    "Deslauriers et al. — Measuring actual learning versus feeling of learning",
+    "Docktor et al. — Assessing student written problem solutions",
+    "Kuo et al. — Assessing mathematical sensemaking in physics",
+    "Musengimana et al. — Instructional strategies for enhancing students’ problem-solving skills in physics",
+    "Hofmann et al. — Supporting sensemaking of physics equations"
+  ],
+  "casos_transversales": ["Equilibrio de tres cargas eléctricas mediante la ley de Coulomb", "Cálculo de longitudes de onda de la serie de Balmer"],
+  "notas": "Se recuperaron las prioridades semanales y la bibliografía inicial, no una asignación exacta de artículos por semana ni fechas calendario. Los productos son una propuesta operativa; ninguna intervención se declara ejecutada."
+}

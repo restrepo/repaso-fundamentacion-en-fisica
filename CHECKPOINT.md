@@ -29,3 +29,9 @@
 5. Actualizar registro maestro, portada, fuente editorial y documento de progreso cuando exista nueva evidencia de contenido o validación completa.
 
 No declarar el capítulo 4 ni el programa como estables todavía. Mantener las convenciones del curso, el ancho disponible y los elementos interactivos; excluir datos personales y evaluaciones reservadas.
+
+## Recuperación del programa PER — 29 de noviembre de 2026
+- Cronograma revisado de ocho semanas recuperado, con unidades primero; 3 h/semana.
+- Fuente: `fuentes/per/cronograma.json`; seguimiento: `docs/programa/per.html`, generado con leccion-a-deck.
+- Próximo paso: semana 1. No hay avances PER semanales confirmados ni fecha de inicio acordada.
+- Verificación: estructura del sitio y presencia de 16 diapositivas y cromo comprobadas. Validación visual pendiente (Chromium no disponible en el entorno de construcción).

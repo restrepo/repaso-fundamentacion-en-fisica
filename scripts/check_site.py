@@ -13,3 +13,10 @@ for ch in json.loads((site/'programa.json').read_text())['capitulos']:
             assert len(re.findall(r'<div class="recurso" data-slide="\d+"',s))==72
             assert 'body{margin:0;width:100%;max-width:none' in s
 print("PASS: site files, registry and interactive chapter structure. Browser validation remains pending.")
+
+per=json.loads((root/"fuentes/per/cronograma.json").read_text())
+assert per==json.loads((site/"programa/per-cronograma.json").read_text())
+assert [w["id"] for w in per["semanas"]]==list(range(1,9))
+assert (site/"programa/per.html").is_file()
+assert len(re.findall(r'class="diapositiva"', (site/"programa/per.html").read_text()))>=8
+print("PASS: PER schedule and generated deck")
