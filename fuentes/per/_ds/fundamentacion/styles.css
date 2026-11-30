@@ -2,7 +2,7 @@
    Papel cálido, tinta casi negra, un acento principal (azul) y dos acentos
    de rol (verde, ámbar) para distinguir magnitudes en figuras y fórmulas. */
 :root{
-  --color-bg:#FAF9F6;
+  --color-bg:#FFFFFF;
   --color-surface:#F2F0EA;
   --color-text:#1B1A18;
   --color-divider:#D6D1C6;
@@ -43,3 +43,7 @@
   --radius-md:6px;
   --shadow-lg:0 18px 48px rgba(27,26,24,.18);
 }
+
+/* Fondo blanco también fuera del escenario de proporción 19:9. */
+html, html body { background: #fff; color-scheme: light; }
+html #escenario { box-shadow: none; }
