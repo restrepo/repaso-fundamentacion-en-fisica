@@ -37,6 +37,29 @@
           "prioridad": "Complementaria",
           "enfoque": "Examinar estrategias de evaluación de expresiones en física introductoria, incluido el análisis de unidades."
         }
+      ],
+      "pregunta_investigacion": "¿Cómo podemos enseñar a los estudiantes a manipular las magnitudes físicas y sus unidades como parte integral del razonamiento matemático, en lugar de tratar la conversión de unidades como un procedimiento mecánico separado?",
+      "plan_trabajo": [
+        {
+          "actividad": "Leer Amos et al. (2020)",
+          "minutos": 30
+        },
+        {
+          "actividad": "Leer Hofmann et al. (2026)",
+          "minutos": 45
+        },
+        {
+          "actividad": "Leer secciones seleccionadas de Akinyemi et al. (2025)",
+          "minutos": 30
+        },
+        {
+          "actividad": "Discusión crítica y síntesis",
+          "minutos": 30
+        },
+        {
+          "actividad": "Diseñar una actividad diagnóstica inicial",
+          "minutos": 45
+        }
       ]
     },
     {
@@ -150,5 +173,12 @@
       "cita": "Akinyemi, Loverude y Thompson (2025). Solution evaluation strategies used by first-year physics students.",
       "url": "https://doi.org/10.1103/rsh8-1ftk"
     }
-  ]
+  ],
+  "checkpoint": {
+    "id": "PER-W1-READINGS-2026-11-29",
+    "fecha": "2026-11-29",
+    "estado": "Plan y bibliografía preparados; lecturas y diagnóstico aún no realizados.",
+    "proximo_paso": "Leer Amos et al. (2020), registrar la pregunta, población, método, hallazgos y limitaciones; continuar con Hofmann y Akinyemi, sintetizar evidencia y diseñar un diagnóstico de unidades.",
+    "criterio_cierre": "Registrar fichas de lectura, síntesis crítica, borrador de diagnóstico con criterios de evaluación y decisiones; distinguir resultados publicados de hipótesis y evaluación local aún pendiente."
+  }
 }

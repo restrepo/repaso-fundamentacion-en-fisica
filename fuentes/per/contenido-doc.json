@@ -25,7 +25,7 @@
     {
       "id": "semana-1",
       "titulo": "Semana 1 · Magnitudes físicas, unidades y análisis dimensional",
-      "principal": "<p><strong>Aplicación al curso:</strong> Fluidez de unidades, consistencia dimensional y conversiones solo cuando sean necesarias.</p><p><strong>Estado:</strong> Pendiente</p><p><a href=\"#lecturas-semana-1\">Lecturas de esta semana</a></p>",
+      "principal": "<p><strong>Aplicación al curso:</strong> Fluidez de unidades, consistencia dimensional y conversiones solo cuando sean necesarias.</p><p><strong>Estado:</strong> Pendiente</p><p><a href=\"#lecturas-semana-1\">Lecturas de esta semana</a> · <a href=\"#pregunta-semana-1\">Pregunta de investigación y plan</a></p>",
       "fuentes": [
         "semana-1"
       ],
@@ -199,6 +199,15 @@
       ]
     },
     {
+      "id": "pregunta-semana-1",
+      "titulo": "Semana 1 · Pregunta de investigación y plan",
+      "principal": "<p>¿Cómo podemos enseñar a los estudiantes a manipular las magnitudes físicas y sus unidades como parte integral del razonamiento matemático, en lugar de tratar la conversión de unidades como un procedimiento mecánico separado?</p><table><thead><tr><th>Actividad</th><th>Minutos</th></tr></thead><tbody><tr><td>Leer Amos et al. (2020)</td><td>30</td></tr><tr><td>Leer Hofmann et al. (2026)</td><td>45</td></tr><tr><td>Leer secciones seleccionadas de Akinyemi et al. (2025)</td><td>30</td></tr><tr><td>Discusión crítica y síntesis</td><td>30</td></tr><tr><td>Diseñar una actividad diagnóstica inicial</td><td>45</td></tr></tbody></table><p>Total: 180 minutos.</p>",
+      "fuentes": [
+        "pregunta-semana-1"
+      ],
+      "detalles": []
+    },
+    {
       "id": "casos",
       "titulo": "Dos casos transversales",
       "principal": "<ul><li>Equilibrio de tres cargas eléctricas mediante la ley de Coulomb</li><li>Cálculo de longitudes de onda de la serie de Balmer</li></ul><p>Elegir unidades coherentes, simplificar simbólicamente, anticipar las unidades del resultado, convertir solo si hace falta y comprobar plausibilidad.</p>",
@@ -240,6 +249,15 @@
       "principal": "<p>Plan recuperado; ejecución no documentada</p><p>Material de apoyo existente: apuntes interactivos del capítulo 4; validación parcial. No constituye evidencia de una intervención PER.</p><p>Próximo paso: iniciar la semana 1 y documentar lecturas, diagnóstico y decisiones.</p><p>Se recuperaron las prioridades semanales y la bibliografía inicial; enlaces verificados. Lecturas de la semana 1: selección propuesta. Las lecturas de las semanas 2–8 y las fechas calendario están por definir. Ninguna intervención se declara ejecutada.</p>",
       "fuentes": [
         "seguimiento"
+      ],
+      "detalles": []
+    },
+    {
+      "id": "checkpoint",
+      "titulo": "Checkpoint y continuidad",
+      "principal": "<p>PER-W1-READINGS-2026-11-29</p><p>Plan y bibliografía preparados; lecturas y diagnóstico aún no realizados.</p><p>Leer Amos et al. (2020), registrar la pregunta, población, método, hallazgos y limitaciones; continuar con Hofmann y Akinyemi, sintetizar evidencia y diseñar un diagnóstico de unidades.</p><p>Registrar fichas de lectura, síntesis crítica, borrador de diagnóstico con criterios de evaluación y decisiones; distinguir resultados publicados de hipótesis y evaluación local aún pendiente.</p>",
+      "fuentes": [
+        "checkpoint"
       ],
       "detalles": []
     }

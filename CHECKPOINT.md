@@ -37,3 +37,19 @@ No declarar el capítulo 4 ni el programa como estables todavía. Mantener las c
 - Verificación: estructura del sitio y presencia de 16 diapositivas y cromo comprobadas. Validación visual pendiente (Chromium no disponible en el entorno de construcción).
 
 - Versión de lectura vertical PER: `docs/programa/per-documento.html`, generada con leccion-to-doc desde el registro maestro; índice, cronograma y 16 subsecciones colapsables.
+
+## PER-W1-READINGS-2026-11-29 — checkpoint de investigación
+
+**Estado:** cronograma completo, bibliografía enlazada y lecturas de semana 1 seleccionadas. Ninguna lectura, intervención ni evaluación local se declara realizada. No hay fecha de inicio acordada.
+
+**Pregunta de investigación de la semana 1:** ¿Cómo podemos enseñar a los estudiantes a manipular las magnitudes físicas y sus unidades como parte integral del razonamiento matemático, en lugar de tratar la conversión de unidades como un procedimiento mecánico separado?
+
+**Próximo paso:** iniciar con [Amos et al. (2020)](https://doi.org/10.1119/perc.2020.pr.Amos) ([PDF](https://www.per-central.org/items/perc/5301.pdf)); elaborar ficha crítica con pregunta, muestra, método, resultados, limitaciones y aplicación al curso. Continuar con [Hofmann et al. (2026)](https://doi.org/10.1103/mb7q-kf2s) y secciones seleccionadas de [Akinyemi et al. (2025)](https://doi.org/10.1103/rsh8-1ftk). Plan: 30 + 45 + 30 minutos de lectura, 30 de síntesis y 45 de diseño diagnóstico (180 min).
+
+**Criterio de cierre:** fichas de lectura, síntesis de evidencia, borrador de diagnóstico y criterios de evaluación; no confundir datos publicados con resultados del curso. Registrar decisiones y evidencias en el registro maestro. Tras revisión, actualizar estado y regenerar ambos formatos; no iniciar pruebas con estudiantes ni publicar datos personales sin autorización pertinente.
+
+**Instrucción para retomar:** Continuar desde checkpoint PER-W1-READINGS-2026-11-29 del repositorio restrepo/repaso-fundamentacion-en-fisica. Leer el registro maestro y las fuentes, empezar con Amos et al. (2020), preparar fichas críticas y una propuesta diagnóstica alineada con la pregunta de investigación. Documentar evidencias y limitaciones; mantener el repositorio original intacto; actualizar las dos versiones PER y el checkpoint cuando exista progreso verificable.
+
+- [Documento vertical](https://restrepo.github.io/repaso-fundamentacion-en-fisica/programa/per-documento.html#pregunta-semana-1)
+- [Diapositivas](https://restrepo.github.io/repaso-fundamentacion-en-fisica/programa/per.html)
+- Registro maestro: `fuentes/per/cronograma.json`.
